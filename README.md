@@ -92,8 +92,9 @@ mutation{
 }
 
 - Update plan status (mutation):
+  
+*Returns boolean: true when update succeeds or error message when validation fails (e.g. not all steps Done/Cancelled)*
 
-# Returns boolean: true when update succeeds, error message when validation fails (e.g. not all steps Done/Cancelled)
 mutation{
   updatePlanStatus(input:  {
      planId:   "<Plan ID>",
